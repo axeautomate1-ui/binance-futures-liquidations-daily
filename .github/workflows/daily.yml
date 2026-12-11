@@ -2,7 +2,7 @@ name: daily update
 
 on:
   schedule:
-    - cron: "25 0 * * *"
+    - cron: "25 0,6,12,18 * * *"
   workflow_dispatch:
 
 permissions:
