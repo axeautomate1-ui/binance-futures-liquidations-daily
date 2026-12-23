@@ -77,6 +77,8 @@ Values are notional in USD (price × quantity of each liquidation order). "Longs
 
 [PerpGuard](https://perpguard.com/binance-liquidations) records Binance's public liquidation stream (`forceOrder`) around the clock. **Binance publishes at most one liquidation order per contract per second**, so in a fast move many liquidations never appear in the stream: every figure here is a **lower bound** of what was really liquidated. A day marked *partial* started before recording began.
 
+Looking ahead instead of back? The [liquidation map](https://perpguard.com/binance-liquidation-map) estimates where the next longs and shorts would be liquidated ([open-source version](https://github.com/axeautomate1-ui/binance-liquidation-map)).
+
 The same data, live and per contract: [last 24 hours](https://perpguard.com/binance-liquidations), per contract (e.g. [BTCUSDT](https://perpguard.com/binance-liquidations/BTCUSDT)), and by day (e.g. [2026-12-07](https://perpguard.com/binance-liquidations/2026-12-07)). JSON API: `https://perpguard.com/api/binance/liquidations/days` and `https://perpguard.com/api/binance/liquidations/YYYY-MM-DD`.
 
 ## Use it
