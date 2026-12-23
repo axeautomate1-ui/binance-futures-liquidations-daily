@@ -4,6 +4,8 @@ Daily totals of liquidations on Binance USDⓈ-M perpetual futures: how much was
 
 As a web page: **[axeautomate1-ui.github.io/binance-futures-liquidations-daily](https://axeautomate1-ui.github.io/binance-futures-liquidations-daily/)**.
 
+Need it per contract and live? Use the **[free JSON API](https://github.com/axeautomate1-ui/binance-liquidations-api)**, no key: `https://perpguard.com/api/binance/liquidations/BTCUSDT`
+
 <!-- data:start -->
 ### Latest day: 2026-12-22 (UTC)
 
