@@ -7,40 +7,41 @@ As a web page: **[axeautomate1-ui.github.io/binance-futures-liquidations-daily](
 Need it per contract and live? Use the **[free JSON API](https://github.com/axeautomate1-ui/binance-liquidations-api)**, no key: `https://perpguard.com/api/binance/liquidations/BTCUSDT`
 
 <!-- data:start -->
-### Latest day: 2026-12-23 (UTC)
+### Latest day: 2026-12-24 (UTC)
 
-**$93.56M** liquidated across 27,788 liquidation orders: $62.28M of longs, $31.29M of shorts.
+**$174.82M** liquidated across 25,864 liquidation orders: $53.42M of longs, $121.41M of shorts.
 
 | # | Contract | Liquidated | Longs | Shorts | Orders |
 |---|---|---:|---:|---:|---:|
-| 1 | [BTCUSDT](https://perpguard.com/binance-liquidations/BTCUSDT) | $29.25M | $22.01M | $7.24M | 1,336 |
-| 2 | [ETHUSDT](https://perpguard.com/binance-liquidations/ETHUSDT) | $14.98M | $9.96M | $5.03M | 990 |
-| 3 | [ZECUSDT](https://perpguard.com/binance-liquidations/ZECUSDT) | $8.45M | $5.93M | $2.52M | 1,430 |
-| 4 | [SOXLUSDT](https://perpguard.com/binance-liquidations/SOXLUSDT) | $4.18M | $2.64M | $1.54M | 534 |
-| 5 | [SOLUSDT](https://perpguard.com/binance-liquidations/SOLUSDT) | $3.47M | $2.16M | $1.31M | 472 |
-| 6 | [ANTUSDT](https://perpguard.com/binance-liquidations/ANTUSDT) | $2.65M | $130.81K | $2.52M | 374 |
-| 7 | BTCUSDC | $2.30M | $1.99M | $308.15K | 130 |
-| 8 | [DIAUSDT](https://perpguard.com/binance-liquidations/DIAUSDT) | $2.16M | $620.88K | $1.54M | 1,532 |
-| 9 | [HOMEUSDT](https://perpguard.com/binance-liquidations/HOMEUSDT) | $1.87M | $692.30K | $1.18M | 2,108 |
-| 10 | ETHUSDC | $1.23M | $839.68K | $390.75K | 143 |
-| 11 | [XRPUSDT](https://perpguard.com/binance-liquidations/XRPUSDT) | $1.19M | $950.25K | $235.58K | 272 |
-| 12 | [BTWUSDT](https://perpguard.com/binance-liquidations/BTWUSDT) | $1.11M | $400.74K | $711.00K | 1,042 |
-| 13 | [SKYAIUSDT](https://perpguard.com/binance-liquidations/SKYAIUSDT) | $1.07M | $413.43K | $656.49K | 1,135 |
-| 14 | [1000PEPEUSDT](https://perpguard.com/binance-liquidations/1000PEPEUSDT) | $774.00K | $692.28K | $81.73K | 221 |
-| 15 | [NVDAUSDT](https://perpguard.com/binance-liquidations/NVDAUSDT) | $674.97K | $273.21K | $401.77K | 181 |
+| 1 | [BTCUSDT](https://perpguard.com/binance-liquidations/BTCUSDT) | $55.44M | $16.37M | $39.07M | 1,579 |
+| 2 | [ETHUSDT](https://perpguard.com/binance-liquidations/ETHUSDT) | $41.22M | $16.10M | $25.12M | 1,236 |
+| 3 | [ANTUSDT](https://perpguard.com/binance-liquidations/ANTUSDT) | $28.50M | $175.27K | $28.33M | 305 |
+| 4 | [ZECUSDT](https://perpguard.com/binance-liquidations/ZECUSDT) | $8.12M | $2.55M | $5.58M | 1,064 |
+| 5 | ETHUSDC | $4.25M | $2.80M | $1.45M | 192 |
+| 6 | [SOLUSDT](https://perpguard.com/binance-liquidations/SOLUSDT) | $4.09M | $1.04M | $3.06M | 456 |
+| 7 | BTCUSDC | $3.78M | $1.40M | $2.38M | 250 |
+| 8 | [SPCXUSDT](https://perpguard.com/binance-liquidations/SPCXUSDT) | $3.64M | $17.60K | $3.62M | 37 |
+| 9 | [XRPUSDT](https://perpguard.com/binance-liquidations/XRPUSDT) | $2.35M | $787.94K | $1.56M | 480 |
+| 10 | [SOXLUSDT](https://perpguard.com/binance-liquidations/SOXLUSDT) | $1.67M | $1.49M | $182.36K | 247 |
+| 11 | [STRKUSDT](https://perpguard.com/binance-liquidations/STRKUSDT) | $1.17M | $300.82K | $866.23K | 748 |
+| 12 | [HOMEUSDT](https://perpguard.com/binance-liquidations/HOMEUSDT) | $1.10M | $406.64K | $697.76K | 1,241 |
+| 13 | [SNDKUSDT](https://perpguard.com/binance-liquidations/SNDKUSDT) | $835.95K | $461.77K | $374.18K | 131 |
+| 14 | [PUMPUSDT](https://perpguard.com/binance-liquidations/PUMPUSDT) | $827.75K | $419.80K | $407.95K | 376 |
+| 15 | [DIAUSDT](https://perpguard.com/binance-liquidations/DIAUSDT) | $825.80K | $274.90K | $550.90K | 751 |
 
 Largest single liquidations that day:
 
-- $10.07M long on BTCUSDT at 46744.3, 02:05 UTC
-- $1.21M long on BTCUSDC at 46547.1, 14:30 UTC
-- $757.21K long on ETHUSDT at 1514.42, 02:04 UTC
-- $535.10K long on ETHUSDT at 1489.06, 15:19 UTC
-- $500.95K long on ETHUSDC at 1504.46, 13:33 UTC
+- $26.40M short on ANTUSDT at 159.878, 14:31 UTC
+- $9.13M short on ETHUSDT at 1563.98, 14:31 UTC
+- $6.09M long on ETHUSDT at 1525.93, 20:01 UTC
+- $3.59M short on SPCXUSDT at 156.29, 14:31 UTC
+- $2.41M long on BTCUSDT at 48208.5, 20:01 UTC
 
 ### Daily totals
 
 | Date (UTC) | Liquidated | Longs | Shorts | Orders |
 |---|---:|---:|---:|---:|
+| [2026-12-24](https://perpguard.com/binance-liquidations/2026-12-24) | $174.82M | $53.42M | $121.41M | 25,864 |
 | [2026-12-23](https://perpguard.com/binance-liquidations/2026-12-23) | $93.56M | $62.28M | $31.29M | 27,788 |
 | [2026-12-22](https://perpguard.com/binance-liquidations/2026-12-22) | $268.05M | $87.26M | $180.79M | 45,670 |
 | [2026-12-21](https://perpguard.com/binance-liquidations/2026-12-21) | $107.83M | $82.15M | $25.68M | 35,690 |
@@ -63,7 +64,7 @@ Largest single liquidations that day:
 | [2026-12-04](https://perpguard.com/binance-liquidations/2026-12-04) | $1.29B | $1.13B | $160.34M | 160,628 |
 | [2026-12-03](https://perpguard.com/binance-liquidations/2026-12-03) *(partial day)* | $128.03M | $74.55M | $53.47M | 18,038 |
 
-_Updated 2026-12-24 19:02 UTC._
+_Updated 2026-12-25 06:38 UTC._
 <!-- data:end -->
 
 ## Files
